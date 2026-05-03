@@ -7,6 +7,7 @@ An AI-powered web application that analyzes light curve data to detect the prese
 - **Deep Learning Model:** Uses a custom pre-trained CNN-LSTM model built with TensorFlow for accurate time-series classification.
 - **Interactive UI:** A modern, responsive React frontend utilizing Vite and Tailwind CSS.
 - **3D Visualizations:** Immersive space-themed design featuring 3D model rendering.
+- **Collaborative Development:** Built with multiple contributors using GitHub workflows.
 
 ## 🛠️ Tech Stack
 - **Frontend:** React 18, Vite, TailwindCSS, Recharts
